@@ -8,7 +8,7 @@ N/A
 | Contributor | Tasks |
 | --- | --- |
 | Anna Lin |  |
-| Seth Yoo | Something <br> Something |
+| Seth Yoo | - Updated README to include more information <br> - Created and updated appropriate templates, including Pull Request, and Issues <br> - Updated wiki to include Documentation review and contributions <br> - Frontend styling updates |
 | Tony Yin |  |
 | Minsung Cho |  |
 | Jaewon Kim |  |
