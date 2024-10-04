@@ -8,7 +8,7 @@ N/A
 | Contributor | Tasks |
 | --- | --- |
 | Anna Lin |  |
-| Seth Yoo |  |
+| Seth Yoo | Something <br> Something |
 | Tony Yin |  |
 | Minsung Cho |  |
 | Jaewon Kim |  |
