@@ -9,7 +9,7 @@ N/A
 | --- | --- |
 | Anna Lin |  |
 | Seth Yoo | - Updated README to include more information <br> - Created and updated appropriate templates, including Pull Request, and Issues <br> - Updated wiki to include Documentation review and contributions <br> - Frontend styling updates |
-| Tony Yin |  |
+| **Tony Yin** | - Performed code refactor for improved maintainability <br> - Updated wiki documentation <br> - Created and managed issues for documentation improvements |
 | Minsung Cho |  |
 | Jaewon Kim |  |
 | Rusiru Dharmasekhara |  |
