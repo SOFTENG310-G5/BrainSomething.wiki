@@ -12,4 +12,4 @@ N/A
 | **Tony Yin** | - Performed code refactor for improved maintainability <br> - Updated wiki documentation <br> - Created and managed issues for documentation improvements |
 | Minsung Cho |  |
 | Jaewon Kim |  |
-| Rusiru Dharmasekhara | - Modified structure of application <br> - Extended scores and statistics to every game <br> - Created overall leaderboard on home page <br> - Created functionality for daily fetching of scores in each game  |
+| Rusiru Dharmasekhara | - Modified structure of application <br> - Extended scores and statistics to every game <br> - Created overall and game specific scoring formulas <br> - Created overall leaderboard on home page <br> - Created functionality for daily fetching of scores in each game  |
