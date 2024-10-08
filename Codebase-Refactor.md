@@ -3,6 +3,8 @@ For Assignment 2, our team focused on a refactor aimed at improving the maintain
 
 Additionally, we performed a focused refactor of the existing Record Controller in the backend. The previous implementation had significant duplicate logic for handling different screen types and updating overall scores, which complicated maintenance and extension. By introducing helper functions like getRecordsByScreen, getTopScoresByScreen, and updateOverallScore, we centralized and streamlined the logic, reducing code duplication. This allows developers to easily modify how records are fetched or how overall scores are updated without having to change multiple functions across the controller.
 
+As part of this refactor, we also renamed the Backend folder to backend to follow a clearer and more consistent naming convention.
+
 The refactor has already brought noticeable benefits to our team. By centralizing the styles, future development and updates to the CSS have become more efficient, as developers no longer need to search through multiple folders to find and modify styles. This has also streamlined the process of adding new components, as all CSS now follows the same predictable structure. In the backend, developers can now quickly implement changes related to record handling and overall score updates due to the clearer structure provided by the refactored functions.
 
 Overall, this refactor has laid a solid foundation for ongoing work in Assignment 2 and beyond. It improves the maintainability of the codebase by making it more structured and easier to scale as the project grows. Future changes, such as adding new game record handling or adjusting styling, will benefit from this improved organization, allowing for a smoother development process.
