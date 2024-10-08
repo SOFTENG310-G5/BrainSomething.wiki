@@ -7,7 +7,7 @@ N/A
 
 | Contributor | Tasks |
 | --- | --- |
-| Anna Lin |  |
+| Anna Lin | - Setup MongoDB backend account  <br>- Setup BrainSomething email <br> - Made NavBar <br>- Updated layout of the games <br>- Deployed the website on Render |
 | Seth Yoo | - Updated README to include more information <br> - Created and updated appropriate templates, including Pull Request, and Issues <br> - Updated wiki to include Documentation review and contributions <br> - Frontend styling updates |
 | **Tony Yin** | - Performed code refactor for improved maintainability <br> - Updated wiki documentation <br> - Created and managed issues for documentation improvements |
 | Minsung Cho |  |
