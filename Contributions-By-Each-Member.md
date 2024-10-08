@@ -11,5 +11,5 @@ N/A
 | Seth Yoo | - Updated README to include more information <br> - Created and updated appropriate templates, including Pull Request, and Issues <br> - Updated wiki to include Documentation review and contributions <br> - Frontend styling updates |
 | **Tony Yin** | - Performed code refactor for improved maintainability <br> - Updated wiki documentation <br> - Created and managed issues for documentation improvements |
 | Minsung Cho |  |
-| Jaewon Kim | - Redesigned Home Page and added Header and the description about the website <br> - Implemented the footer <br> - Implemented Scroll feature <br> - Attempted to deploy website using Github Pages |
+| Jaewon Kim | - Redesigned Home Page and added Header and the description about the website <br> - Styled the website using CSS <br> - Implemented the footer <br> - Implemented Scroll feature <br> - Attempted to deploy website using Github Pages |
 | Rusiru Dharmasekhara | - Modified structure of application <br> - Extended scores and statistics to every game <br> - Created overall and game specific scoring formulas <br> - Created overall leaderboard on home page <br> - Created functionality for daily fetching of scores in each game  |
